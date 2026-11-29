@@ -24,7 +24,11 @@ jobs:
       # 失败会让本次运行标红，GitHub 给仓库所有者发邮件
       - name: Fetch shelf
         run: uv run scripts/fetch.py ${{ inputs.probe && '--probe' || '' }}
+        env:
+          WEREAD_API_KEY: ${{ secrets.WEREAD_API_KEY }}
+      # 微信读书单独失败时，豆瓣的更新仍要提交
       - name: Commit changes
+        if: success() || failure()
         run: |
           git add -A data.json covers heartbeat.json
           if git diff --staged --quiet; then exit 0; fi
