@@ -1,0 +1,32 @@
+name: Sync Douban shelf
+on:
+  schedule:
+    - cron: '17 19 * * *'   # 北京时间每天 03:17
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: 试下载一张封面
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.0
+      # 失败会让本次运行标红，GitHub 给仓库所有者发邮件
+      - name: Fetch shelf
+        run: uv run scripts/fetch.py ${{ inputs.probe && '--probe' || '' }}
+      - name: Commit changes
+        run: |
+          git add -A data.json covers heartbeat.json
+          if git diff --staged --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: sync shelf"
+          git push
