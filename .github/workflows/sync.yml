@@ -19,6 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.0
+        with:
+          cache-dependency-glob: scripts/fetch.py
       # 失败会让本次运行标红，GitHub 给仓库所有者发邮件
       - name: Fetch shelf
         run: uv run scripts/fetch.py ${{ inputs.probe && '--probe' || '' }}
