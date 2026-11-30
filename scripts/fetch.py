@@ -2,7 +2,7 @@
 # requires-python = ">=3.12"
 # dependencies = ["pillow==13.0.0"]
 # ///
-"""抓取豆瓣的书影记录和微信读书的书架，写入 data.json 和 covers/。
+"""抓取豆瓣的书影记录（看过、在看；读过、在读、想读），写入 data.json 和 covers/。
 
 用法：
     uv run scripts/fetch.py            # 增量更新
@@ -11,10 +11,10 @@
 走移动端接口 m.douban.com/rexxar（必须带 Referer）。封面有防盗链，必须转存。
 任何一类豆瓣列表抓取失败，或条目数异常减少，都保留旧数据并以非零状态退出。
 
-微信读书走官方 Agent 接口，需要环境变量 WEREAD_API_KEY；只收录非私密的书。
-没设该变量时沿用上次的微信读书条目；接口出错时同样沿用，但以非零状态退出。
+只收录豆瓣上非私密的标记：在豆瓣把某条设为私密，下次同步就会从数据里移除。
 """
 import argparse
+import colorsys
 import io
 import json
 import os
@@ -38,11 +38,11 @@ UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
 REFERER = f"https://m.douban.com/people/{USER_ID}/"
 PAGE = 50
 DELAY = 1.5
-KINDS = ("movie", "book")
-STATUSES = ("done", "doing")
+# 豆瓣接口里的状态：done 看过/读过，doing 在看/在读，mark 想看/想读。书架要分三层，书多抓一个“想读”
+STATUSES = {"movie": ("done", "doing"), "book": ("done", "doing", "mark")}
+# 写进 data.json 时把 mark 叫作 wish，和页面上的“想读”对应
+STATUS_NAME = {"mark": "wish"}
 BJ = timezone(timedelta(hours=8))
-WEREAD_API = "https://i.weread.qq.com/api/agent/gateway"
-WEREAD_SKILL_VERSION = "1.0.6"
 
 
 class FetchError(RuntimeError):
@@ -91,7 +91,7 @@ def to_item(kind: str, status: str, raw: dict) -> dict:
         "id": sid,
         "source": "douban",
         "kind": "book" if kind == "book" else ("tv" if subject.get("subtype") == "tv" else "movie"),
-        "status": status,
+        "status": STATUS_NAME.get(status, status),
         "title": subject.get("title") or "",
         "year": int(year) if year.isdigit() else None,
         "meta": subject.get("card_subtitle") or "",
@@ -104,58 +104,6 @@ def to_item(kind: str, status: str, raw: dict) -> dict:
         "url": subject.get("url") or "",
         "_pic": pic.get("large") or pic.get("normal") or subject.get("cover_url") or "",
     }
-
-
-def weread_call(key: str, api: str, **params) -> dict:
-    body = json.dumps({"api_name": api, "skill_version": WEREAD_SKILL_VERSION, **params}).encode()
-    req = urllib.request.Request(WEREAD_API, data=body, headers={
-        "Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            data = json.loads(resp.read())
-    except (OSError, ValueError) as e:
-        raise FetchError(f"微信读书 {api}: {e}") from e
-    if data.get("errcode"):
-        raise FetchError(f"微信读书 {api}: {data.get('errcode')} {data.get('errmsg')}")
-    return data
-
-
-def fetch_weread(key: str) -> list[dict]:
-    """书架上的非私密书。读完为 done，读过一部分为 doing，没翻开为 shelf。"""
-    shelf = weread_call(key, "/shelf/sync")
-    if "books" not in shelf:
-        raise FetchError("微信读书书架返回缺少 books 字段")
-    items = []
-    for book in shelf["books"]:
-        # 缺少 secret 字段时按私密处理
-        if book.get("secret") != 0:
-            continue
-        book_id = str(book["bookId"])
-        if book.get("finishReading"):
-            status = "done"
-        else:
-            progress = weread_call(key, "/book/getprogress", bookId=book_id).get("book") or {}
-            status = "doing" if progress.get("progress") or progress.get("isStartReading") else "shelf"
-            time.sleep(DELAY / 3)
-        read_at = book.get("readUpdateTime")
-        items.append({
-            "id": f"wr-{book_id}",
-            "source": "weread",
-            "kind": "book",
-            "status": status,
-            "title": book.get("title") or "",
-            "year": None,
-            "meta": book.get("author") or "",
-            "genres": [book["category"]] if book.get("category") else [],
-            "marked_at": datetime.fromtimestamp(read_at, BJ).date().isoformat() if read_at else "",
-            "my_rating": 0,
-            "my_comment": "",
-            "my_tags": [],
-            "douban_rating": None,
-            "url": book.get("deepLink") or "",
-            "_pic": (book.get("cover") or "").replace("/t6_", "/t9_"),
-        })
-    return items
 
 
 def to_cover(url: str) -> tuple[bytes, int, int]:
@@ -190,6 +138,24 @@ def save_cover(item: dict, previous: dict) -> None:
     time.sleep(DELAY / 3)
 
 
+def spine_color(path: Path) -> tuple[str, str]:
+    """从封面取一个有分量的颜色做书脊（页面上的书架用），并给出配套的字色。"""
+    with Image.open(path) as src:
+        im = src.convert("RGB").resize((32, 48)).quantize(colors=6)
+    pal = im.getpalette()
+
+    def score(entry):
+        count, idx = entry
+        r, g, b = (v / 255 for v in pal[idx * 3:idx * 3 + 3])
+        _, light, sat = colorsys.rgb_to_hls(r, g, b)
+        return count * (0.25 + sat) * (0.35 if light > 0.88 or light < 0.06 else 1)
+
+    _, idx = max(im.getcolors(), key=score)
+    r, g, b = pal[idx * 3:idx * 3 + 3]
+    lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255
+    return f"#{r:02x}{g:02x}{b:02x}", "#1d1d1f" if lum > 0.55 else "#faf8f3"
+
+
 def write_json(path: Path, data: dict) -> None:
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -206,8 +172,8 @@ def main() -> int:
 
     raw: list[tuple[str, str, dict]] = []
     try:
-        for kind in KINDS:
-            for status in STATUSES:
+        for kind, statuses in STATUSES.items():
+            for status in statuses:
                 rows = fetch_list(kind, status)
                 print(f"{kind}/{status}: {len(rows)}")
                 raw += [(kind, status, r) for r in rows]
@@ -219,17 +185,8 @@ def main() -> int:
         print(f"抓取失败，保留旧数据：{e}", file=sys.stderr)
         return 1
 
-    previous_weread = [i for i in old["items"] if i.get("source") == "weread"]
+    # 微信读书已停用（书架只用豆瓣，方便在豆瓣里控制哪些公开），旧数据里的微信读书条目不再保留
     previous_douban = [i for i in old["items"] if i.get("source") != "weread"]
-    weread_error = ""
-    weread_items = None
-    key = os.environ.get("WEREAD_API_KEY", "").strip()
-    if key:
-        try:
-            weread_items = fetch_weread(key)
-            print(f"weread（非私密）: {len(weread_items)}")
-        except FetchError as e:
-            weread_error = str(e)
 
     items, seen = [], set()
     for kind, status, row in raw:
@@ -248,9 +205,11 @@ def main() -> int:
         return 1
 
     COVERS.mkdir(exist_ok=True)
-    for item in items + (weread_items or []):
+    for item in items:
         save_cover(item, known.get((item["kind"] == "book", item["id"]), {}))
-    items += previous_weread if weread_items is None else weread_items
+        # 书架上的书脊颜色：从封面取色，没有封面时用中性灰
+        if item["kind"] == "book":
+            item["spine"], item["ink"] = spine_color(ROOT / item["cover"]) if item["cover"] else ("#3a3a3c", "#faf8f3")
     items.sort(key=lambda i: (i["marked_at"], i["id"]), reverse=True)
 
     used = {Path(i["cover"]).name for i in items if i["cover"]}
@@ -271,9 +230,6 @@ def main() -> int:
     if not HEARTBEAT.exists() or json.loads(HEARTBEAT.read_text()) != month:
         write_json(HEARTBEAT, month)
     print(f"缺封面：{sum(1 for i in items if not i['cover'])}")
-    if weread_error:
-        print(f"微信读书抓取失败，沿用旧数据：{weread_error}", file=sys.stderr)
-        return 1
     return 0
 
 
