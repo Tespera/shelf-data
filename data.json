@@ -1,48 +1,48 @@
 {
- "updated_at": "2026-11-30T09:27:15+08:00",
+ "updated_at": "2026-11-30T14:26:28+08:00",
  "source": "https://www.douban.com/people/162368243/",
  "items": [
   {
-   "id": "wr-3300054143",
-   "source": "weread",
+   "id": "38929993",
+   "source": "douban",
    "kind": "book",
-   "status": "shelf",
-   "title": "史蒂夫·乔布斯传（典藏版）",
+   "status": "wish",
+   "title": "闲暇时分的男人",
    "year": null,
-   "meta": "沃尔特·艾萨克森",
-   "genres": [
-    "经济理财-商业"
-   ],
+   "meta": "[加] 安妮·卡森 / 2026 / 四川人民出版社",
+   "genres": [],
    "marked_at": "2026-11-30",
    "my_rating": 0,
    "my_comment": "",
    "my_tags": [],
-   "douban_rating": null,
-   "url": "https://weread.qq.com/book-detail?type=1&v=df332000813ab7ba6g013fc6",
-   "cover": "covers/book-wr-3300054143.webp",
-   "cover_w": 428,
-   "cover_h": 611
+   "douban_rating": 8.7,
+   "url": "https://book.douban.com/subject/38929993/",
+   "cover": "covers/book-38929993.webp",
+   "cover_w": 1080,
+   "cover_h": 1833,
+   "spine": "#9d2515",
+   "ink": "#faf8f3"
   },
   {
-   "id": "wr-28165041",
-   "source": "weread",
+   "id": "3633461",
+   "source": "douban",
    "kind": "book",
-   "status": "shelf",
-   "title": "俞军产品方法论",
+   "status": "wish",
+   "title": "一句顶一万句",
    "year": null,
-   "meta": "俞军等",
-   "genres": [
-    "经济理财-商业"
-   ],
+   "meta": "刘震云 / 2009 / 长江文艺出版社",
+   "genres": [],
    "marked_at": "2026-11-30",
    "my_rating": 0,
    "my_comment": "",
    "my_tags": [],
-   "douban_rating": null,
-   "url": "https://weread.qq.com/book-detail?type=1&v=1cc3252071adc3b11cc0162",
-   "cover": "covers/book-wr-28165041.webp",
-   "cover_w": 428,
-   "cover_h": 616
+   "douban_rating": 8.8,
+   "url": "https://book.douban.com/subject/3633461/",
+   "cover": "covers/book-3633461.webp",
+   "cover_w": 600,
+   "cover_h": 887,
+   "spine": "#fefae7",
+   "ink": "#1d1d1f"
   },
   {
    "id": "36314809",
@@ -82,7 +82,30 @@
    "url": "https://book.douban.com/subject/36284266/",
    "cover": "covers/book-36284266.webp",
    "cover_w": 544,
-   "cover_h": 800
+   "cover_h": 800,
+   "spine": "#3b3a3c",
+   "ink": "#faf8f3"
+  },
+  {
+   "id": "35339729",
+   "source": "douban",
+   "kind": "book",
+   "status": "wish",
+   "title": "微信背后的产品观",
+   "year": null,
+   "meta": "张小龙 / 2021 / 电子工业出版社",
+   "genres": [],
+   "marked_at": "2026-11-30",
+   "my_rating": 0,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 8.7,
+   "url": "https://book.douban.com/subject/35339729/",
+   "cover": "covers/book-35339729.webp",
+   "cover_w": 549,
+   "cover_h": 776,
+   "spine": "#dbdbdb",
+   "ink": "#1d1d1f"
   },
   {
    "id": "35143790",
@@ -101,7 +124,9 @@
    "url": "https://book.douban.com/subject/35143790/",
    "cover": "covers/book-35143790.webp",
    "cover_w": 640,
-   "cover_h": 835
+   "cover_h": 835,
+   "spine": "#fcfffc",
+   "ink": "#1d1d1f"
   },
   {
    "id": "35117072",
@@ -120,7 +145,9 @@
    "url": "https://book.douban.com/subject/35117072/",
    "cover": "covers/book-35117072.webp",
    "cover_w": 1080,
-   "cover_h": 1080
+   "cover_h": 1080,
+   "spine": "#7d7a7c",
+   "ink": "#faf8f3"
   },
   {
    "id": "34907971",
@@ -139,7 +166,9 @@
    "url": "https://book.douban.com/subject/34907971/",
    "cover": "covers/book-34907971.webp",
    "cover_w": 560,
-   "cover_h": 800
+   "cover_h": 800,
+   "spine": "#e5ddcf",
+   "ink": "#1d1d1f"
   },
   {
    "id": "33391219",
@@ -158,7 +187,9 @@
    "url": "https://book.douban.com/subject/33391219/",
    "cover": "covers/book-33391219.webp",
    "cover_w": 1080,
-   "cover_h": 1622
+   "cover_h": 1622,
+   "spine": "#0065b0",
+   "ink": "#faf8f3"
   },
   {
    "id": "33298549",
@@ -177,7 +208,9 @@
    "url": "https://book.douban.com/subject/33298549/",
    "cover": "covers/book-33298549.webp",
    "cover_w": 561,
-   "cover_h": 823
+   "cover_h": 823,
+   "spine": "#838992",
+   "ink": "#faf8f3"
   },
   {
    "id": "26879778",
@@ -196,7 +229,9 @@
    "url": "https://book.douban.com/subject/26879778/",
    "cover": "covers/book-26879778.webp",
    "cover_w": 1080,
-   "cover_h": 1674
+   "cover_h": 1674,
+   "spine": "#434a4a",
+   "ink": "#faf8f3"
   },
   {
    "id": "26369699",
@@ -215,7 +250,9 @@
    "url": "https://book.douban.com/subject/26369699/",
    "cover": "covers/book-26369699.webp",
    "cover_w": 527,
-   "cover_h": 773
+   "cover_h": 773,
+   "spine": "#0e79bf",
+   "ink": "#faf8f3"
   },
   {
    "id": "25862578",
@@ -234,7 +271,9 @@
    "url": "https://book.douban.com/subject/25862578/",
    "cover": "covers/book-25862578.webp",
    "cover_w": 500,
-   "cover_h": 699
+   "cover_h": 699,
+   "spine": "#0d4866",
+   "ink": "#faf8f3"
   },
   {
    "id": "2295163",
@@ -253,7 +292,9 @@
    "url": "https://book.douban.com/subject/2295163/",
    "cover": "covers/book-2295163.webp",
    "cover_w": 400,
-   "cover_h": 567
+   "cover_h": 567,
+   "spine": "#e3781f",
+   "ink": "#faf8f3"
   },
   {
    "id": "11524204",
@@ -272,7 +313,30 @@
    "url": "https://book.douban.com/subject/11524204/",
    "cover": "covers/book-11524204.webp",
    "cover_w": 338,
-   "cover_h": 500
+   "cover_h": 500,
+   "spine": "#4b5b6c",
+   "ink": "#faf8f3"
+  },
+  {
+   "id": "10517238",
+   "source": "douban",
+   "kind": "book",
+   "status": "wish",
+   "title": "平凡的世界",
+   "year": null,
+   "meta": "路遥 / 2012 / 北京十月文艺出版社",
+   "genres": [],
+   "marked_at": "2026-11-30",
+   "my_rating": 0,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 9.0,
+   "url": "https://book.douban.com/subject/10517238/",
+   "cover": "covers/book-10517238.webp",
+   "cover_w": 356,
+   "cover_h": 500,
+   "spine": "#fff6e9",
+   "ink": "#1d1d1f"
   },
   {
    "id": "36809864",
@@ -824,27 +888,6 @@
    "cover": "covers/movie-1291822.webp",
    "cover_w": 540,
    "cover_h": 797
-  },
-  {
-   "id": "wr-834333",
-   "source": "weread",
-   "kind": "book",
-   "status": "shelf",
-   "title": "金字塔原理（麦肯锡40年经典培训教材）",
-   "year": null,
-   "meta": "[美]芭芭拉·明托",
-   "genres": [
-    "经济理财-管理"
-   ],
-   "marked_at": "2024-09-29",
-   "my_rating": 0,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": null,
-   "url": "https://weread.qq.com/book-detail?type=1&v=d4f320705cbb1dd4f6fa3de",
-   "cover": "covers/book-wr-834333.webp",
-   "cover_w": 428,
-   "cover_h": 616
   },
   {
    "id": "33456512",
