@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T14:26:28+08:00",
+ "updated_at": "2026-12-01T08:36:14+08:00",
  "source": "https://www.douban.com/people/162368243/",
  "items": [
   {
@@ -22,6 +22,51 @@
    "cover_h": 1833,
    "spine": "#9d2515",
    "ink": "#faf8f3"
+  },
+  {
+   "id": "37116446",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "给阿嬷的情书",
+   "year": 2026,
+   "meta": "2026 / 中国大陆 / 剧情 家庭 / 蓝鸿春 / 李思潼 王彦桐",
+   "genres": [
+    "剧情",
+    "家庭"
+   ],
+   "marked_at": "2026-11-30",
+   "my_rating": 4,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 9.3,
+   "url": "https://movie.douban.com/subject/37116446/",
+   "cover": "covers/movie-37116446.webp",
+   "cover_w": 540,
+   "cover_h": 809
+  },
+  {
+   "id": "36474027",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "镖人：风起大漠",
+   "year": 2026,
+   "meta": "2026 / 中国大陆 / 动作 武侠 古装 / 袁和平 / 吴京 谢霆锋",
+   "genres": [
+    "动作",
+    "武侠",
+    "古装"
+   ],
+   "marked_at": "2026-11-30",
+   "my_rating": 3,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 7.4,
+   "url": "https://movie.douban.com/subject/36474027/",
+   "cover": "covers/movie-36474027.webp",
+   "cover_w": 540,
+   "cover_h": 756
   },
   {
    "id": "3633461",
@@ -87,6 +132,30 @@
    "ink": "#faf8f3"
   },
   {
+   "id": "35811064",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "欢迎来龙餐馆",
+   "year": 2026,
+   "meta": "2026 / 中国大陆 / 剧情 战争 / 文牧野 / 沈腾 蒋奇明",
+   "genres": [
+    "剧情",
+    "战争"
+   ],
+   "marked_at": "2026-11-30",
+   "my_rating": 4,
+   "my_comment": "",
+   "my_tags": [
+    "战争"
+   ],
+   "douban_rating": 8.7,
+   "url": "https://movie.douban.com/subject/35811064/",
+   "cover": "covers/movie-35811064.webp",
+   "cover_w": 540,
+   "cover_h": 756
+  },
+  {
    "id": "35339729",
    "source": "douban",
    "kind": "book",
@@ -106,6 +175,39 @@
    "cover_h": 776,
    "spine": "#dbdbdb",
    "ink": "#1d1d1f"
+  },
+  {
+   "id": "35155748",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "金刚川",
+   "year": 2020,
+   "meta": "2020 / 中国大陆 / 剧情 战争 / 管虎 郭帆 路阳 / 张译 吴京",
+   "genres": [
+    "剧情",
+    "战争"
+   ],
+   "marked_at": "2026-11-30",
+   "my_rating": 3,
+   "my_comment": "",
+   "my_tags": [
+    "二战",
+    "爱国",
+    "军事",
+    "历史",
+    "国军",
+    "抗战",
+    "战争",
+    "张译",
+    "吴京",
+    "管虎"
+   ],
+   "douban_rating": 6.3,
+   "url": "https://movie.douban.com/subject/35155748/",
+   "cover": "covers/movie-35155748.webp",
+   "cover_w": 540,
+   "cover_h": 756
   },
   {
    "id": "35143790",
@@ -183,7 +285,7 @@
    "my_rating": 5,
    "my_comment": "",
    "my_tags": [],
-   "douban_rating": 8.0,
+   "douban_rating": 7.9,
    "url": "https://book.douban.com/subject/33391219/",
    "cover": "covers/book-33391219.webp",
    "cover_w": 1080,
@@ -213,6 +315,29 @@
    "ink": "#faf8f3"
   },
   {
+   "id": "30433456",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "碟中谍8：最终清算",
+   "year": 2025,
+   "meta": "2025 / 美国 / 动作 惊悚 冒险 / 克里斯托弗·麦奎里 / 汤姆·克鲁斯 海莉·阿特维尔",
+   "genres": [
+    "动作",
+    "惊悚",
+    "冒险"
+   ],
+   "marked_at": "2026-11-30",
+   "my_rating": 3,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 7.5,
+   "url": "https://movie.douban.com/subject/30433456/",
+   "cover": "covers/movie-30433456.webp",
+   "cover_w": 540,
+   "cover_h": 795
+  },
+  {
    "id": "26879778",
    "source": "douban",
    "kind": "book",
@@ -232,6 +357,29 @@
    "cover_h": 1674,
    "spine": "#434a4a",
    "ink": "#faf8f3"
+  },
+  {
+   "id": "26817136",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "疯狂动物城2",
+   "year": 2025,
+   "meta": "2025 / 美国 / 喜剧 动画 悬疑 犯罪 冒险 / 杰拉德·布什 拜伦·霍华德 / 金妮弗·古德温 杰森·贝特曼",
+   "genres": [
+    "喜剧",
+    "动画",
+    "悬疑"
+   ],
+   "marked_at": "2026-11-30",
+   "my_rating": 3,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 8.3,
+   "url": "https://movie.douban.com/subject/26817136/",
+   "cover": "covers/movie-26817136.webp",
+   "cover_w": 540,
+   "cover_h": 771
   },
   {
    "id": "26369699",
