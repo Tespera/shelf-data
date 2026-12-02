@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:36:14+08:00",
+ "updated_at": "2026-12-02T23:42:14+08:00",
  "source": "https://www.douban.com/people/162368243/",
  "items": [
   {
@@ -729,28 +729,6 @@
    "cover_h": 756
   },
   {
-   "id": "35370845",
-   "source": "douban",
-   "kind": "tv",
-   "status": "done",
-   "title": "我是刑警",
-   "year": 2024,
-   "meta": "2024 / 中国大陆 / 剧情 犯罪 / 惠楷栋 / 于和伟 富大龙",
-   "genres": [
-    "剧情",
-    "犯罪"
-   ],
-   "marked_at": "2025-01-08",
-   "my_rating": 4,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": 7.7,
-   "url": "https://movie.douban.com/subject/35370845/",
-   "cover": "covers/movie-35370845.webp",
-   "cover_w": 540,
-   "cover_h": 810
-  },
-  {
    "id": "27115004",
    "source": "douban",
    "kind": "movie",
@@ -900,7 +878,7 @@
    "my_rating": 3,
    "my_comment": "",
    "my_tags": [],
-   "douban_rating": 3.9,
+   "douban_rating": 4.0,
    "url": "https://movie.douban.com/subject/36986329/",
    "cover": "covers/movie-36986329.webp",
    "cover_w": 540,
@@ -1061,29 +1039,6 @@
    "cover_h": 810
   },
   {
-   "id": "1304837",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "爆裂刑警",
-   "year": 1999,
-   "meta": "1999 / 中国香港 / 剧情 动作 犯罪 / 叶伟信 / 吴镇宇 古天乐",
-   "genres": [
-    "剧情",
-    "动作",
-    "犯罪"
-   ],
-   "marked_at": "2024-09-24",
-   "my_rating": 3,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": 7.6,
-   "url": "https://movie.douban.com/subject/1304837/",
-   "cover": "covers/movie-1304837.webp",
-   "cover_w": 540,
-   "cover_h": 810
-  },
-  {
    "id": "35498648",
    "source": "douban",
    "kind": "movie",
@@ -1235,7 +1190,7 @@
    "my_rating": 4,
    "my_comment": "",
    "my_tags": [],
-   "douban_rating": 5.4,
+   "douban_rating": 5.3,
    "url": "https://movie.douban.com/subject/36975801/",
    "cover": "covers/movie-36975801.webp",
    "cover_w": 540,
@@ -1325,50 +1280,6 @@
    "douban_rating": 5.0,
    "url": "https://movie.douban.com/subject/36790514/",
    "cover": "covers/movie-36790514.webp",
-   "cover_w": 540,
-   "cover_h": 810
-  },
-  {
-   "id": "36741900",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "四平警事之钻石大劫案",
-   "year": 2024,
-   "meta": "2024 / 中国大陆 / 剧情 喜剧 家庭 犯罪 / 张浩 / 张浩 吴尔渥",
-   "genres": [
-    "剧情",
-    "喜剧",
-    "家庭"
-   ],
-   "marked_at": "2024-07-13",
-   "my_rating": 2,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": 5.0,
-   "url": "https://movie.douban.com/subject/36741900/",
-   "cover": "covers/movie-36741900.webp",
-   "cover_w": 540,
-   "cover_h": 809
-  },
-  {
-   "id": "35296312",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "兄弟，请注意",
-   "year": 2023,
-   "meta": "2023 / 中国大陆 / 喜剧 / 崔志佳 / 张琪 韩彦博",
-   "genres": [
-    "喜剧"
-   ],
-   "marked_at": "2024-07-13",
-   "my_rating": 2,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": 5.4,
-   "url": "https://movie.douban.com/subject/35296312/",
-   "cover": "covers/movie-35296312.webp",
    "cover_w": 540,
    "cover_h": 810
   },
@@ -1481,28 +1392,6 @@
    "cover": "covers/movie-36572608.webp",
    "cover_w": 540,
    "cover_h": 810
-  },
-  {
-   "id": "36368986",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "小马鞭",
-   "year": 2023,
-   "meta": "2023 / 中国大陆 / 剧情 儿童 / 董新文 夏普卡提·木拉提 / 巴合波力·胡阿提别克 菈芯·哈米提",
-   "genres": [
-    "剧情",
-    "儿童"
-   ],
-   "marked_at": "2024-06-30",
-   "my_rating": 4,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": null,
-   "url": "https://movie.douban.com/subject/36368986/",
-   "cover": "covers/movie-36368986.webp",
-   "cover_w": 540,
-   "cover_h": 756
   },
   {
    "id": "35725869",
@@ -2515,29 +2404,6 @@
    "cover": "covers/movie-35660795.webp",
    "cover_w": 540,
    "cover_h": 755
-  },
-  {
-   "id": "36498940",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "苍狼之绝命行动",
-   "year": 2023,
-   "meta": "2023 / 中国大陆 / 剧情 动作 战争 / 王利兴 / 吴承轩 冯越",
-   "genres": [
-    "剧情",
-    "动作",
-    "战争"
-   ],
-   "marked_at": "2023-08-06",
-   "my_rating": 3,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": null,
-   "url": "https://movie.douban.com/subject/36498940/",
-   "cover": "covers/movie-36498940.webp",
-   "cover_w": 540,
-   "cover_h": 807
   },
   {
    "id": "35818074",
@@ -3694,49 +3560,6 @@
    "cover_h": 756
   },
   {
-   "id": "35460157",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "人生大事",
-   "year": 2022,
-   "meta": "2022 / 中国大陆 中国香港 / 剧情 家庭 / 刘江江 / 朱一龙 杨恩又",
-   "genres": [
-    "剧情",
-    "家庭"
-   ],
-   "marked_at": "2022-09-03",
-   "my_rating": 5,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": 7.4,
-   "url": "https://movie.douban.com/subject/35460157/",
-   "cover": "covers/movie-35460157.webp",
-   "cover_w": 540,
-   "cover_h": 755
-  },
-  {
-   "id": "35131346",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "隐入尘烟",
-   "year": 2022,
-   "meta": "2022 / 中国大陆 / 剧情 / 李睿珺 / 武仁林 海清",
-   "genres": [
-    "剧情"
-   ],
-   "marked_at": "2022-08-28",
-   "my_rating": 5,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": 8.4,
-   "url": "https://movie.douban.com/subject/35131346/",
-   "cover": "covers/movie-35131346.webp",
-   "cover_w": 540,
-   "cover_h": 806
-  },
-  {
    "id": "27131218",
    "source": "douban",
    "kind": "movie",
@@ -4547,29 +4370,6 @@
    "cover": "covers/movie-2132930.webp",
    "cover_w": 540,
    "cover_h": 751
-  },
-  {
-   "id": "20276229",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "007：无暇赴死",
-   "year": 2021,
-   "meta": "2021 / 英国 美国 / 动作 惊悚 冒险 / 凯瑞·福永 / 丹尼尔·克雷格 蕾雅·赛杜",
-   "genres": [
-    "动作",
-    "惊悚",
-    "冒险"
-   ],
-   "marked_at": "2022-03-29",
-   "my_rating": 4,
-   "my_comment": "",
-   "my_tags": [],
-   "douban_rating": 6.6,
-   "url": "https://movie.douban.com/subject/20276229/",
-   "cover": "covers/movie-20276229.webp",
-   "cover_w": 540,
-   "cover_h": 798
   },
   {
    "id": "10540066",
@@ -8338,36 +8138,6 @@
    "cover": "covers/movie-10574622.webp",
    "cover_w": 540,
    "cover_h": 771
-  },
-  {
-   "id": "10450409",
-   "source": "douban",
-   "kind": "movie",
-   "status": "done",
-   "title": "赛德克·巴莱(上)",
-   "year": 2011,
-   "meta": "2011 / 中国台湾 / 剧情 历史 战争 / 魏德圣 / 林庆台 马志翔",
-   "genres": [
-    "剧情",
-    "历史",
-    "战争"
-   ],
-   "marked_at": "2021-05-30",
-   "my_rating": 5,
-   "my_comment": "",
-   "my_tags": [
-    "战争",
-    "人性",
-    "台湾",
-    "2011",
-    "历史",
-    "史诗"
-   ],
-   "douban_rating": 8.9,
-   "url": "https://movie.douban.com/subject/10450409/",
-   "cover": "covers/movie-10450409.webp",
-   "cover_w": 540,
-   "cover_h": 755
   },
   {
    "id": "6311303",
