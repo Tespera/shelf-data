@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T20:54:18+08:00",
+ "updated_at": "2026-12-03T21:19:46+08:00",
  "source": "https://www.douban.com/people/162368243/",
  "items": [
   {
@@ -104,7 +104,8 @@
    "pages": [
     388
    ],
-   "binding": "平装"
+   "binding": "精装",
+   "height_cm": 21.0
   },
   {
    "id": "26416883",
@@ -130,8 +131,8 @@
    "pages": [
     217
    ],
-   "binding": "精装",
-   "height_cm": 20.0
+   "height_cm": 20.0,
+   "binding": "精装"
   },
   {
    "id": "2567698",
