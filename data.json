@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T21:19:46+08:00",
+ "updated_at": "2026-12-04T04:15:41+08:00",
  "source": "https://www.douban.com/people/162368243/",
  "items": [
   {
@@ -50,9 +50,10 @@
    "ink": "#1d1d1f",
    "isbn": "9787505755185",
    "pages": [
-    412
+    402
    ],
-   "binding": "平装"
+   "binding": "平装",
+   "height_cm": 23.0
   },
   {
    "id": "36104107",
@@ -104,8 +105,8 @@
    "pages": [
     388
    ],
-   "binding": "精装",
-   "height_cm": 21.0
+   "height_cm": 21.0,
+   "binding": "精装"
   },
   {
    "id": "26416883",
