@@ -18,6 +18,7 @@ import colorsys
 import io
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -49,12 +50,12 @@ class FetchError(RuntimeError):
     pass
 
 
-def get(url: str, tries: int = 4) -> bytes:
+def get(url: str, tries: int = 4, timeout: int = 30) -> bytes:
     last = ""
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": REFERER})
-            with urllib.request.urlopen(req, timeout=30) as resp:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read()
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code}"
@@ -138,6 +139,75 @@ def save_cover(item: dict, previous: dict) -> None:
     time.sleep(DELAY / 3)
 
 
+DESC = "https://www.douban.com/doubanapp//h5/book/{}/desc"
+NLC = "http://opac.nlc.cn/F/?func=find-b&find_code=ISB&request={}&local_base=NLC01"
+DETAIL = ("isbn", "pages", "height_cm", "binding")
+# 国家图书馆的检索服务经常直接断开连接（实测一半以上），每本每次同步只试一次、限时 15 秒，
+# 一次同步最多查这么多本，查不到的下次再试，免得拖垮整个同步
+NLC_PER_RUN = 10
+
+
+def plain(html: bytes) -> str:
+    text = re.sub(r"<script.*?</script>|<style.*?</style>", "", html.decode("utf-8", "ignore"), flags=re.S)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>|&nbsp;", " ", text))
+
+
+def parse_nlc(text: str) -> dict:
+    """国家图书馆书目的载体形态项，如“362页 ; 21cm”“16,330页 : 照片 ; 21cm”“3册(412;420;419页) ; 22cm”"""
+    m = re.search(r"载体形态项 (.*?)cm", text)
+    if not m:
+        return {}
+    form, out = m.group(1), {}
+    height = re.search(r"(\d+(?:\.\d+)?)(?:\s*[×x]\s*\d+(?:\.\d+)?)?\s*$", form)
+    if height:
+        out["height_cm"] = float(height.group(1))
+    vols = re.search(r"\d+册\(([\d;]+)页\)", form)
+    if vols:
+        out["pages"] = [int(p) for p in vols.group(1).split(";")]
+    else:
+        # “16,330页”：前面是罗马数字页码的前言，一并算进厚度
+        pages = re.search(r"([\d,]+)页", form)
+        if pages:
+            out["pages"] = [sum(int(p) for p in pages.group(1).split(",") if p)]
+    if re.search(r"ISBN: [\d-]+ 精装", text):
+        out["binding"] = "精装"
+    return out
+
+
+def book_detail(item: dict, previous: dict, budget: list[int]) -> None:
+    """书架按真实尺寸摆书用：书号、每册页数、高度（厘米）、精装或平装。
+    豆瓣给书号、页数、装帧；国家图书馆书目给高度和分册页数，以它为准。
+    查到高度后不再请求；查不到的下次同步再试，页面上缺的尺寸用常见值代替。"""
+    item.update({k: previous[k] for k in DETAIL if k in previous})
+    if item.get("height_cm"):
+        return
+    if not item.get("isbn"):   # 豆瓣部分拿到过就不再请求，只补查国家图书馆
+        try:
+            text = plain(get(DESC.format(item["id"])))
+            isbn = re.search(r"ISBN (\d{10,13})", text)
+            pages = re.search(r"页数 (\d+)", text)
+            binding = re.search(r"装帧 (\S+)", text)
+            if isbn:
+                item["isbn"] = isbn.group(1)
+            if pages and not item.get("pages"):
+                item["pages"] = [int(pages.group(1))]
+            if binding:
+                item["binding"] = "精装" if "精装" in binding.group(1) else "平装"
+        except FetchError as e:
+            print(f"  豆瓣出版信息失败，下次再试：{item['title']}（{e}）", file=sys.stderr)
+    if item.get("isbn") and budget[0] > 0:
+        budget[0] -= 1
+        try:
+            found = parse_nlc(plain(get(NLC.format(item["isbn"]), tries=1, timeout=15)))
+        except FetchError as e:
+            found = {}
+            print(f"  国家图书馆书目失败，下次再试：{item['title']}（{e}）", file=sys.stderr)
+        if found.get("binding") or item.get("binding") == "精装":
+            found["binding"] = "精装"
+        item.update(found)
+    time.sleep(DELAY)
+
+
 def spine_color(path: Path) -> tuple[str, str]:
     """从封面取一个有分量的颜色做书脊（页面上的书架用），并给出配套的字色。"""
     with Image.open(path) as src:
@@ -205,11 +275,13 @@ def main() -> int:
         return 1
 
     COVERS.mkdir(exist_ok=True)
+    nlc_budget = [NLC_PER_RUN]
     for item in items:
         save_cover(item, known.get((item["kind"] == "book", item["id"]), {}))
         # 书架上的书脊颜色：从封面取色，没有封面时用中性灰
         if item["kind"] == "book":
             item["spine"], item["ink"] = spine_color(ROOT / item["cover"]) if item["cover"] else ("#3a3a3c", "#faf8f3")
+            book_detail(item, known.get((True, item["id"]), {}), nlc_budget)
     items.sort(key=lambda i: (i["marked_at"], i["id"]), reverse=True)
 
     used = {Path(i["cover"]).name for i in items if i["cover"]}

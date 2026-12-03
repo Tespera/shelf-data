@@ -19,6 +19,8 @@
 
 `items[]`：`id`、`source`（douban）、`kind`（movie / tv / book）、`status`（done 看过读过 / doing 在看在读 / wish 想读）、`title`、`year`、`meta`（地区、类型、主创的一行摘要）、`genres`、`marked_at`、`my_rating`（1–5，0 为未评分）、`my_comment`、`my_tags`、`douban_rating`、`url`、`cover`、`cover_w`、`cover_h`；书另有 `spine`、`ink`（书脊底色与字色，从封面取色）。
 
+书还有按真实尺寸摆书架用的出版信息（缺失时页面用常见值代替）：`isbn`；`pages`（每册页数的数组，多册书如“3册(412;420;419页)”有几册就几项）；`height_cm`（高度）；`binding`（精装 / 平装）。书号、页数、装帧来自豆瓣；高度和分册页数来自[国家图书馆书目](http://opac.nlc.cn/)，以它为准。国家图书馆的检索服务经常断开连接，查不到的书每次同步补查一次（每次最多 10 本），查到后不再请求。
+
 ## 手动同步
 
 ```bash

@@ -1,7 +1,164 @@
 {
- "updated_at": "2026-12-02T23:42:14+08:00",
+ "updated_at": "2026-12-03T20:54:18+08:00",
  "source": "https://www.douban.com/people/162368243/",
  "items": [
+  {
+   "id": "37144359",
+   "source": "douban",
+   "kind": "book",
+   "status": "wish",
+   "title": "百年孤独",
+   "year": null,
+   "meta": "[哥伦比亚]加西亚·马尔克斯 [哥伦比亚] 加西亚·马尔克斯 / 2025 / 南海出版公司",
+   "genres": [],
+   "marked_at": "2026-12-03",
+   "my_rating": 0,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 9.6,
+   "url": "https://book.douban.com/subject/37144359/",
+   "cover": "covers/book-37144359.webp",
+   "cover_w": 1041,
+   "cover_h": 1500,
+   "spine": "#b31f2e",
+   "ink": "#faf8f3",
+   "isbn": "9787573510921",
+   "pages": [
+    360
+   ],
+   "binding": "精装"
+  },
+  {
+   "id": "36221918",
+   "source": "douban",
+   "kind": "book",
+   "status": "wish",
+   "title": "胡思乱想消除指南",
+   "year": null,
+   "meta": "[澳] 萨拉·埃德尔曼 Sarah Edelman / 2023 / 中国友谊出版公司",
+   "genres": [],
+   "marked_at": "2026-12-03",
+   "my_rating": 0,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 8.1,
+   "url": "https://book.douban.com/subject/36221918/",
+   "cover": "covers/book-36221918.webp",
+   "cover_w": 650,
+   "cover_h": 906,
+   "spine": "#b3ce95",
+   "ink": "#1d1d1f",
+   "isbn": "9787505755185",
+   "pages": [
+    412
+   ],
+   "binding": "平装"
+  },
+  {
+   "id": "36104107",
+   "source": "douban",
+   "kind": "book",
+   "status": "done",
+   "title": "长安的荔枝",
+   "year": null,
+   "meta": "马伯庸 / 2022 / 湖南文艺出版社",
+   "genres": [],
+   "marked_at": "2026-12-03",
+   "my_rating": 4,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 8.5,
+   "url": "https://book.douban.com/subject/36104107/",
+   "cover": "covers/book-36104107.webp",
+   "cover_w": 768,
+   "cover_h": 1093,
+   "spine": "#b1957f",
+   "ink": "#1d1d1f",
+   "isbn": "9787572608582",
+   "pages": [
+    224
+   ],
+   "binding": "平装"
+  },
+  {
+   "id": "33440205",
+   "source": "douban",
+   "kind": "book",
+   "status": "done",
+   "title": "你当像鸟飞往你的山",
+   "year": null,
+   "meta": "[美] 塔拉·韦斯特弗 / 2019 / 南海出版公司",
+   "genres": [],
+   "marked_at": "2026-12-03",
+   "my_rating": 4,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 8.7,
+   "url": "https://book.douban.com/subject/33440205/",
+   "cover": "covers/book-33440205.webp",
+   "cover_w": 510,
+   "cover_h": 738,
+   "spine": "#9d3531",
+   "ink": "#faf8f3",
+   "isbn": "9787544276986",
+   "pages": [
+    388
+   ],
+   "binding": "平装"
+  },
+  {
+   "id": "26416883",
+   "source": "douban",
+   "kind": "book",
+   "status": "wish",
+   "title": "乌合之众",
+   "year": null,
+   "meta": "［法］居斯塔夫·勒庞 / 2015 / 浙江文艺出版社",
+   "genres": [],
+   "marked_at": "2026-12-03",
+   "my_rating": 0,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 8.1,
+   "url": "https://book.douban.com/subject/26416883/",
+   "cover": "covers/book-26416883.webp",
+   "cover_w": 1080,
+   "cover_h": 1548,
+   "spine": "#cd0f31",
+   "ink": "#faf8f3",
+   "isbn": "9787533941963",
+   "pages": [
+    217
+   ],
+   "binding": "精装",
+   "height_cm": 20.0
+  },
+  {
+   "id": "2567698",
+   "source": "douban",
+   "kind": "book",
+   "status": "done",
+   "title": "三体",
+   "year": null,
+   "meta": "刘慈欣 / 2008 / 重庆出版社",
+   "genres": [],
+   "marked_at": "2026-12-03",
+   "my_rating": 4,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 8.9,
+   "url": "https://book.douban.com/subject/2567698/",
+   "cover": "covers/book-2567698.webp",
+   "cover_w": 350,
+   "cover_h": 500,
+   "spine": "#fbeb6a",
+   "ink": "#1d1d1f",
+   "isbn": "9787536692930",
+   "pages": [
+    302
+   ],
+   "binding": "平装"
+  },
   {
    "id": "38929993",
    "source": "douban",
@@ -15,13 +172,19 @@
    "my_rating": 0,
    "my_comment": "",
    "my_tags": [],
-   "douban_rating": 8.7,
+   "douban_rating": 8.5,
    "url": "https://book.douban.com/subject/38929993/",
    "cover": "covers/book-38929993.webp",
    "cover_w": 1080,
    "cover_h": 1833,
    "spine": "#9d2515",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787220149481",
+   "pages": [
+    233
+   ],
+   "height_cm": 18.0,
+   "binding": "平装"
   },
   {
    "id": "37116446",
@@ -87,7 +250,13 @@
    "cover_w": 600,
    "cover_h": 887,
    "spine": "#fefae7",
-   "ink": "#1d1d1f"
+   "ink": "#1d1d1f",
+   "isbn": "9787535439765",
+   "pages": [
+    362
+   ],
+   "height_cm": 21.0,
+   "binding": "精装"
   },
   {
    "id": "36314809",
@@ -129,7 +298,13 @@
    "cover_w": 544,
    "cover_h": 800,
    "spine": "#3b3a3c",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787521752236",
+   "pages": [
+    547
+   ],
+   "height_cm": 23.0,
+   "binding": "平装"
   },
   {
    "id": "35811064",
@@ -174,7 +349,13 @@
    "cover_w": 549,
    "cover_h": 776,
    "spine": "#dbdbdb",
-   "ink": "#1d1d1f"
+   "ink": "#1d1d1f",
+   "isbn": "9787121402524",
+   "pages": [
+    160
+   ],
+   "height_cm": 20.0,
+   "binding": "平装"
   },
   {
    "id": "35155748",
@@ -228,7 +409,13 @@
    "cover_w": 640,
    "cover_h": 835,
    "spine": "#fcfffc",
-   "ink": "#1d1d1f"
+   "ink": "#1d1d1f",
+   "isbn": "9787201161693",
+   "pages": [
+    199
+   ],
+   "height_cm": 20.0,
+   "binding": "平装"
   },
   {
    "id": "35117072",
@@ -249,7 +436,13 @@
    "cover_w": 1080,
    "cover_h": 1080,
    "spine": "#7d7a7c",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787559642998",
+   "pages": [
+    241
+   ],
+   "height_cm": 23.0,
+   "binding": "平装"
   },
   {
    "id": "34907971",
@@ -270,7 +463,13 @@
    "cover_w": 560,
    "cover_h": 800,
    "spine": "#e5ddcf",
-   "ink": "#1d1d1f"
+   "ink": "#1d1d1f",
+   "isbn": "9787521712056",
+   "pages": [
+    346
+   ],
+   "height_cm": 21.0,
+   "binding": "精装"
   },
   {
    "id": "33391219",
@@ -291,7 +490,13 @@
    "cover_w": 1080,
    "cover_h": 1622,
    "spine": "#0065b0",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787544294829",
+   "pages": [
+    333
+   ],
+   "height_cm": 23.0,
+   "binding": "精装"
   },
   {
    "id": "33298549",
@@ -312,7 +517,13 @@
    "cover_w": 561,
    "cover_h": 823,
    "spine": "#838992",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787533956318",
+   "pages": [
+    187
+   ],
+   "height_cm": 21.0,
+   "binding": "精装"
   },
   {
    "id": "30433456",
@@ -356,7 +567,13 @@
    "cover_w": 1080,
    "cover_h": 1674,
    "spine": "#434a4a",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787544766500",
+   "pages": [
+    442
+   ],
+   "height_cm": 21.0,
+   "binding": "精装"
   },
   {
    "id": "26817136",
@@ -400,7 +617,13 @@
    "cover_w": 527,
    "cover_h": 773,
    "spine": "#0e79bf",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787111495482",
+   "pages": [
+    221
+   ],
+   "height_cm": 25.0,
+   "binding": "平装"
   },
   {
    "id": "25862578",
@@ -421,7 +644,13 @@
    "cover_w": 500,
    "cover_h": 699,
    "spine": "#0d4866",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787544270878",
+   "pages": [
+    291
+   ],
+   "height_cm": 21.0,
+   "binding": "精装"
   },
   {
    "id": "2295163",
@@ -442,7 +671,13 @@
    "cover_w": 400,
    "cover_h": 567,
    "spine": "#e3781f",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787020063659",
+   "pages": [
+    574
+   ],
+   "height_cm": 24.0,
+   "binding": "平装"
   },
   {
    "id": "11524204",
@@ -463,7 +698,13 @@
    "cover_w": 338,
    "cover_h": 500,
    "spine": "#4b5b6c",
-   "ink": "#faf8f3"
+   "ink": "#faf8f3",
+   "isbn": "9787020090006",
+   "pages": [
+    362
+   ],
+   "height_cm": 23.0,
+   "binding": "精装"
   },
   {
    "id": "10517238",
@@ -484,7 +725,15 @@
    "cover_w": 356,
    "cover_h": 500,
    "spine": "#fff6e9",
-   "ink": "#1d1d1f"
+   "ink": "#1d1d1f",
+   "isbn": "9787530212004",
+   "pages": [
+    412,
+    420,
+    419
+   ],
+   "height_cm": 22.0,
+   "binding": "平装"
   },
   {
    "id": "36809864",
@@ -727,6 +976,28 @@
    "cover": "covers/movie-36289576.webp",
    "cover_w": 540,
    "cover_h": 756
+  },
+  {
+   "id": "35370845",
+   "source": "douban",
+   "kind": "tv",
+   "status": "done",
+   "title": "我是刑警",
+   "year": 2024,
+   "meta": "2024 / 中国大陆 / 剧情 犯罪 / 惠楷栋 / 于和伟 富大龙",
+   "genres": [
+    "剧情",
+    "犯罪"
+   ],
+   "marked_at": "2025-01-08",
+   "my_rating": 4,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 7.7,
+   "url": "https://movie.douban.com/subject/35370845/",
+   "cover": "covers/movie-35370845.webp",
+   "cover_w": 540,
+   "cover_h": 810
   },
   {
    "id": "27115004",
@@ -1039,6 +1310,29 @@
    "cover_h": 810
   },
   {
+   "id": "1304837",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "爆裂刑警",
+   "year": 1999,
+   "meta": "1999 / 中国香港 / 剧情 动作 犯罪 / 叶伟信 / 吴镇宇 古天乐",
+   "genres": [
+    "剧情",
+    "动作",
+    "犯罪"
+   ],
+   "marked_at": "2024-09-24",
+   "my_rating": 3,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 7.6,
+   "url": "https://movie.douban.com/subject/1304837/",
+   "cover": "covers/movie-1304837.webp",
+   "cover_w": 540,
+   "cover_h": 810
+  },
+  {
    "id": "35498648",
    "source": "douban",
    "kind": "movie",
@@ -1284,6 +1578,50 @@
    "cover_h": 810
   },
   {
+   "id": "36741900",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "四平警事之钻石大劫案",
+   "year": 2024,
+   "meta": "2024 / 中国大陆 / 剧情 喜剧 家庭 犯罪 / 张浩 / 张浩 吴尔渥",
+   "genres": [
+    "剧情",
+    "喜剧",
+    "家庭"
+   ],
+   "marked_at": "2024-07-13",
+   "my_rating": 2,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 5.0,
+   "url": "https://movie.douban.com/subject/36741900/",
+   "cover": "covers/movie-36741900.webp",
+   "cover_w": 540,
+   "cover_h": 809
+  },
+  {
+   "id": "35296312",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "兄弟，请注意",
+   "year": 2023,
+   "meta": "2023 / 中国大陆 / 喜剧 / 崔志佳 / 张琪 韩彦博",
+   "genres": [
+    "喜剧"
+   ],
+   "marked_at": "2024-07-13",
+   "my_rating": 2,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 5.4,
+   "url": "https://movie.douban.com/subject/35296312/",
+   "cover": "covers/movie-35296312.webp",
+   "cover_w": 540,
+   "cover_h": 810
+  },
+  {
    "id": "36822749",
    "source": "douban",
    "kind": "movie",
@@ -1392,6 +1730,28 @@
    "cover": "covers/movie-36572608.webp",
    "cover_w": 540,
    "cover_h": 810
+  },
+  {
+   "id": "36368986",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "小马鞭",
+   "year": 2023,
+   "meta": "2023 / 中国大陆 / 剧情 儿童 / 董新文 夏普卡提·木拉提 / 巴合波力·胡阿提别克 菈芯·哈米提",
+   "genres": [
+    "剧情",
+    "儿童"
+   ],
+   "marked_at": "2024-06-30",
+   "my_rating": 4,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": null,
+   "url": "https://movie.douban.com/subject/36368986/",
+   "cover": "covers/movie-36368986.webp",
+   "cover_w": 540,
+   "cover_h": 756
   },
   {
    "id": "35725869",
@@ -2404,6 +2764,29 @@
    "cover": "covers/movie-35660795.webp",
    "cover_w": 540,
    "cover_h": 755
+  },
+  {
+   "id": "36498940",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "苍狼之绝命行动",
+   "year": 2023,
+   "meta": "2023 / 中国大陆 / 剧情 动作 战争 / 王利兴 / 吴承轩 冯越",
+   "genres": [
+    "剧情",
+    "动作",
+    "战争"
+   ],
+   "marked_at": "2023-08-06",
+   "my_rating": 3,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": null,
+   "url": "https://movie.douban.com/subject/36498940/",
+   "cover": "covers/movie-36498940.webp",
+   "cover_w": 540,
+   "cover_h": 807
   },
   {
    "id": "35818074",
@@ -3560,6 +3943,49 @@
    "cover_h": 756
   },
   {
+   "id": "35460157",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "人生大事",
+   "year": 2022,
+   "meta": "2022 / 中国大陆 中国香港 / 剧情 家庭 / 刘江江 / 朱一龙 杨恩又",
+   "genres": [
+    "剧情",
+    "家庭"
+   ],
+   "marked_at": "2022-09-03",
+   "my_rating": 5,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 7.4,
+   "url": "https://movie.douban.com/subject/35460157/",
+   "cover": "covers/movie-35460157.webp",
+   "cover_w": 540,
+   "cover_h": 755
+  },
+  {
+   "id": "35131346",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "隐入尘烟",
+   "year": 2022,
+   "meta": "2022 / 中国大陆 / 剧情 / 李睿珺 / 武仁林 海清",
+   "genres": [
+    "剧情"
+   ],
+   "marked_at": "2022-08-28",
+   "my_rating": 5,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 8.4,
+   "url": "https://movie.douban.com/subject/35131346/",
+   "cover": "covers/movie-35131346.webp",
+   "cover_w": 540,
+   "cover_h": 806
+  },
+  {
    "id": "27131218",
    "source": "douban",
    "kind": "movie",
@@ -4370,6 +4796,29 @@
    "cover": "covers/movie-2132930.webp",
    "cover_w": 540,
    "cover_h": 751
+  },
+  {
+   "id": "20276229",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "007：无暇赴死",
+   "year": 2021,
+   "meta": "2021 / 英国 美国 / 动作 惊悚 冒险 / 凯瑞·福永 / 丹尼尔·克雷格 蕾雅·赛杜",
+   "genres": [
+    "动作",
+    "惊悚",
+    "冒险"
+   ],
+   "marked_at": "2022-03-29",
+   "my_rating": 4,
+   "my_comment": "",
+   "my_tags": [],
+   "douban_rating": 6.6,
+   "url": "https://movie.douban.com/subject/20276229/",
+   "cover": "covers/movie-20276229.webp",
+   "cover_w": 540,
+   "cover_h": 798
   },
   {
    "id": "10540066",
@@ -8138,6 +8587,36 @@
    "cover": "covers/movie-10574622.webp",
    "cover_w": 540,
    "cover_h": 771
+  },
+  {
+   "id": "10450409",
+   "source": "douban",
+   "kind": "movie",
+   "status": "done",
+   "title": "赛德克·巴莱(上)",
+   "year": 2011,
+   "meta": "2011 / 中国台湾 / 剧情 历史 战争 / 魏德圣 / 林庆台 马志翔",
+   "genres": [
+    "剧情",
+    "历史",
+    "战争"
+   ],
+   "marked_at": "2021-05-30",
+   "my_rating": 5,
+   "my_comment": "",
+   "my_tags": [
+    "战争",
+    "人性",
+    "台湾",
+    "2011",
+    "历史",
+    "史诗"
+   ],
+   "douban_rating": 8.9,
+   "url": "https://movie.douban.com/subject/10450409/",
+   "cover": "covers/movie-10450409.webp",
+   "cover_w": 540,
+   "cover_h": 755
   },
   {
    "id": "6311303",
